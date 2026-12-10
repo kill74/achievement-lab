@@ -1,0 +1,21 @@
+# achievement-lab
+
+A small paired-programming practice lab: short, practical dev notes written
+and reviewed as paired commits (human + AI pair), one focused note per PR.
+
+## Notes
+
+| # | Note |
+|---|---|
+| 01 | [Co-authored-by trailers](docs/01-co-authored-by.md) |
+
+## How this repo works
+
+- Each note lands via a pull request containing a commit with a
+  `Co-authored-by:` trailer crediting both contributors.
+- Notes are intentionally short and reference-style: the command or pattern
+  first, then why it matters, then a minimal example.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
