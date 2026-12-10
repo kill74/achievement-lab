@@ -11,6 +11,7 @@ and reviewed as paired commits (human + AI pair), one focused note per PR.
 | 02 | [Commit messages that explain themselves](docs/02-commit-messages.md) |
 | 03 | [Shell scripts that fail loudly](docs/03-shell-strict-mode.md) |
 | 04 | [Markdown tables and links](docs/04-markdown-tables.md) |
+| 05 | [Python pathlib recipes](docs/05-python-pathlib.md) |
 
 ## How this repo works
 
