@@ -9,6 +9,7 @@ and reviewed as paired commits (human + AI pair), one focused note per PR.
 |---|---|
 | 01 | [Co-authored-by trailers](docs/01-co-authored-by.md) |
 | 02 | [Commit messages that explain themselves](docs/02-commit-messages.md) |
+| 03 | [Shell scripts that fail loudly](docs/03-shell-strict-mode.md) |
 
 ## How this repo works
 
