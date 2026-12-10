@@ -14,6 +14,7 @@ and reviewed as paired commits (human + AI pair), one focused note per PR.
 | 05 | [Python pathlib recipes](docs/05-python-pathlib.md) |
 | 06 | [Go error wrapping with %w](docs/06-go-error-wrapping.md) |
 | 07 | [Rust fmt and clippy checks](docs/07-rust-fmt-clippy.md) |
+| 08 | [HTTP status codes, the short version](docs/08-http-status-codes.md) |
 
 ## How this repo works
 
