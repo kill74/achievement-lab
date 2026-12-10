@@ -13,6 +13,7 @@ and reviewed as paired commits (human + AI pair), one focused note per PR.
 | 04 | [Markdown tables and links](docs/04-markdown-tables.md) |
 | 05 | [Python pathlib recipes](docs/05-python-pathlib.md) |
 | 06 | [Go error wrapping with %w](docs/06-go-error-wrapping.md) |
+| 07 | [Rust fmt and clippy checks](docs/07-rust-fmt-clippy.md) |
 
 ## How this repo works
 
