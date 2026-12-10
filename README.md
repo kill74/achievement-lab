@@ -16,6 +16,7 @@ and reviewed as paired commits (human + AI pair), one focused note per PR.
 | 07 | [Rust fmt and clippy checks](docs/07-rust-fmt-clippy.md) |
 | 08 | [HTTP status codes, the short version](docs/08-http-status-codes.md) |
 | 09 | [Safe SQL upserts (PostgreSQL)](docs/09-sql-upsert.md) |
+| 10 | [README quality checklist](docs/10-readme-checklist.md) |
 
 ## How this repo works
 
